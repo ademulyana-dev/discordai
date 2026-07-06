@@ -27,7 +27,7 @@ A Discord auto-reply bot that automatically responds to messages using **Groq AI
 ## Installation
 
 ```bash
-git clone https://github.com/your-username/discordai.git
+git clone https://github.com/ademulyana-dev/discordai.git
 cd discordai
 ```
 
